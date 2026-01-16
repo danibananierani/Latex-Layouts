@@ -1,0 +1,68 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}  
+\usepackage[T1]{fontenc}   
+\usepackage{mathpazo}      
+\usepackage{amsmath}        
+\usepackage{amsthm}        
+\usepackage[ngerman]{babel}
+\usepackage{enumitem}       
+\usepackage{geometry}      
+\usepackage{xcolor} 
+\usepackage{graphicx}% Für Farben
+\usepackage{tcolorbox}      
+\usepackage{fancyhdr}       
+\geometry{margin=1in}
+
+\pagestyle{fancy}
+\fancyhf{}  
+\fancyhead[L]{\small Aufgaben zum Rechnen mit Termen}
+\fancyhead[C]{\small Datum: \today}
+\fancyhead[R]{\small Seite \thepage}
+\renewcommand{\headrulewidth}{0.2pt}  
+
+% Definition einer "Problem"-Umgebung mit Box
+\tcolorboxenvironment{problem1}{
+    title={\color{white} Aufgabe 1},  
+    boxsep=5pt,  
+    arc=4pt,  
+    drop shadow  
+}
+\tcolorboxenvironment{problem2}{
+    title={\color{white} Aufgabe 2},  
+    boxsep=5pt,  
+    arc=4pt,  
+    drop shadow  
+}
+\tcolorboxenvironment{problem3}{
+    title={\color{white} Aufgabe 3},  
+    boxsep=5pt,  
+    arc=4pt,  
+    drop shadow  
+}
+\tcolorboxenvironment{problem4}{
+    title={\color{white} Aufgabe 4},  
+    boxsep=5pt,  
+    arc=4pt,  
+    drop shadow  
+}
+\tcolorboxenvironment{problem5}{
+    title={\color{white} Aufgabe 5},  
+    boxsep=5pt,  
+    arc=4pt,  
+    drop shadow  
+}
+\tcolorboxenvironment{problem6}{
+    title={\color{white} Aufgabe 5},  
+    boxsep=5pt,  
+    arc=4pt,  
+    drop shadow  
+}
+
+\begin{document}
+
+\thispagestyle{fancy}
+\section{\color{gray} Leichte Aufgaben}
+
+
+\end{problem6}
+\end{document}
